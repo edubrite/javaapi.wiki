@@ -1,1 +1,1 @@
-All source - copyright - EduBrite Systems Inc
+All source - copyright - <a href="http://www.edubrite.com">EduBrite Systems Inc</a>
