@@ -1,6 +1,6 @@
 
 <p align="center">
-<img src="https://www.edubrite.com/oltpublish/static/assets/eb-img/eb-new-logo.png" width="256">
+<a href="http://www.edubrite.com"><img src="https://www.edubrite.com/oltpublish/static/assets/eb-img/eb-new-logo.png" width="256"></a>
 </p>
 
 javaapi
